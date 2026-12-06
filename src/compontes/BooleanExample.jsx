@@ -21,9 +21,11 @@ const BooleanExample = () => {
             <button className='btn btn-danger' onClick={() => setLiked(!liked)}>
                 {liked ? "unlike" : "like"}
             </button>
+            <hr />
         </div>
        </div>
     </div>
+    
   )
 }
 
