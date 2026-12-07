@@ -1,4 +1,4 @@
-import BooleanExample from "./compontes/BooleanExample"
+ import BooleanExample from "./compontes/BooleanExample"
 import NumbeerExample from "./compontes/NumbeerExample"
 import StringExample from "./compontes/StringExample"
 
