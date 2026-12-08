@@ -1,4 +1,5 @@
- import BooleanExample from "./compontes/BooleanExample"
+ import Bgcolo from "./compontes/Bgcolo"
+import BooleanExample from "./compontes/BooleanExample"
 import BooleanExample2 from "./compontes/BooleanExample2"
 import DisplayAddListArray from "./compontes/DisplayAddListArray"
 import DisplayListArray from "./compontes/DisplayListArray"
@@ -37,17 +38,18 @@ function App() {
       </div> */}
 
       <h2>String Example</h2>
-      <StringExample/>
+      {/* <StringExample/> */}
       {/* <BooleanExample/>
       <BooleanExample2/> */}
-      <DisplayListArray/>
+      {/* <DisplayListArray/>
       <DisplayAddListArray/>
       <RemoveLIstArray/>
       <StudentDetailsObject/>
       <StudentUpadateData/>
       <EmployeeDetails/>
       <InputState/>
-      <SerachInput/>
+      <SerachInput/> */}
+      <Bgcolo/>
       
        
     </>
