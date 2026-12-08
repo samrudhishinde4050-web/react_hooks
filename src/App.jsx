@@ -1,6 +1,15 @@
  import BooleanExample from "./compontes/BooleanExample"
+import BooleanExample2 from "./compontes/BooleanExample2"
+import DisplayAddListArray from "./compontes/DisplayAddListArray"
+import DisplayListArray from "./compontes/DisplayListArray"
+import EmployeeDetails from "./compontes/EmployeeDetails"
+import InputState from "./compontes/InputState"
 import NumbeerExample from "./compontes/NumbeerExample"
+import RemoveLIstArray from "./compontes/RemoveLIstArray"
+import SerachInput from "./compontes/SerachInput"
 import StringExample from "./compontes/StringExample"
+import StudentDetailsObject from "./compontes/StudentDetailsObject"
+import StudentUpadateData from "./StudentUpadateData"
 
 
 function App() {
@@ -29,7 +38,17 @@ function App() {
 
       <h2>String Example</h2>
       <StringExample/>
-      <BooleanExample/>
+      {/* <BooleanExample/>
+      <BooleanExample2/> */}
+      <DisplayListArray/>
+      <DisplayAddListArray/>
+      <RemoveLIstArray/>
+      <StudentDetailsObject/>
+      <StudentUpadateData/>
+      <EmployeeDetails/>
+      <InputState/>
+      <SerachInput/>
+      
        
     </>
   )
