@@ -29,6 +29,7 @@ const Bgcolo = () => {
                 onClick={() => setColor("blue")}>
                 Blue
             </button>
+            <button></button>
 
             <h3>Selected Color: {color}</h3>
 
