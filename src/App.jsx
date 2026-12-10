@@ -10,6 +10,12 @@ import RemoveLIstArray from "./compontes/RemoveLIstArray"
 import SerachInput from "./compontes/SerachInput"
 import StringExample from "./compontes/StringExample"
 import StudentDetailsObject from "./compontes/StudentDetailsObject"
+import UseEffectApi from "./compontes/UseEffectApi"
+import UseEffectApiFetch from "./compontes/UseEffectApiFetch"
+import UseEffectDigitalClock from "./compontes/UseEffectDigitalClock"
+import UseEffectEmpty from "./compontes/UseEffectEmpty"
+import UseEffectExample from "./compontes/UseEffectExample"
+import UseEffectWithDepencyArray from "./compontes/UseEffectWithDepencyArray"
 import StudentUpadateData from "./StudentUpadateData"
 
 
@@ -37,7 +43,7 @@ function App() {
         </div>
       </div> */}
 
-      <h2>String Example</h2>
+      {/* <h2>String Example</h2> */}
       {/* <StringExample/> */}
       {/* <BooleanExample/>
       <BooleanExample2/> */}
@@ -49,7 +55,14 @@ function App() {
       <EmployeeDetails/>
       <InputState/>
       <SerachInput/> */}
-      <Bgcolo/>
+      {/* <Bgcolo/> */}
+      {/* <UseEffectExample/> */}
+      {/* <UseEffectEmpty/> */}
+      {/* <UseEffectWithDepencyArray/> */}
+      {/* <UseEffectDigitalClock/> */}
+      {/* <UseEffectApi/> */}
+      <UseEffectApiFetch/>
+
       
        
     </>
